@@ -11,6 +11,14 @@ body {
 }
 
 /* Navbar */
+/* nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+} */
 nav {
   display: flex;
   justify-content: space-between;
