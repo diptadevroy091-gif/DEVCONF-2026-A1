@@ -156,7 +156,7 @@ nav {
 }
 
 .speaker-card:hover {
-  transform: translateY(-10px);
+  transform: translate(-10px);
 }
 
 .speaker-card img {
@@ -214,7 +214,7 @@ nav {
 }
 
 .price-card:hover {
-  transform: translateY(-8px);
+  transform: translate(-8px);
 }
 
 .price-card h4 {
@@ -305,7 +305,7 @@ nav {
 
 .ai-btn:hover {
   background: #2563eb;
-  transform: translateY(-4px);
+  transform: translate(-4px);
 }
 
 footer {
